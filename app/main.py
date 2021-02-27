@@ -18,6 +18,8 @@ from .data import data_source
 from .routers import V1, V2
 from .utils.httputils import setup_client_session, teardown_client_session
 
+import utils.transport
+import utils.session
 # ############
 # FastAPI App
 # ############
